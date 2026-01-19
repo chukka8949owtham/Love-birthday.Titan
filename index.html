@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vijjuluuuuu 🎀 🤍</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. PROFESSIONAL DESIGN SYSTEM (GLOBAL VARIABLES)
+           ========================================================================== */
+        :root {
+            /* Palette: Night Sky Luxury */
+            --bg-deep: #0B1026;
+            --bg-mid: #1C1F4A;
+            --bg-light: #3B2F6B;
+            --moon-glow: #C9D6FF;
+            --romantic-pink: #FF8FB1;
+            --gold-accent: #FFD700;
+            --pearl-white: #F5F7FF;
+            
+            /* UI Elements */
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --glass-heavy: rgba(255, 255, 255, 0.08);
+            
+            /* Typography */
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Poppins', sans-serif;
+            --font-serif: 'Lora', serif;
+            --font-love: 'Dancing Script', cursive;
+            
+            /* Animations */
+            --transition-slow: 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-med: 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            --ease-out-back: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* ==========================================================================
+           2. GLOBAL RESET & CORE STYLES
+           ========================================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            cursor: none; /* Custom interaction engine */
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--pearl-white);
+            font-family: var(--font-body);
+            overflow-x: hidden;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Cinematic Scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: var(--bg-deep); }
+        ::-webkit-scrollbar-thumb { 
+            background: linear-gradient(var(--bg-mid), var(--romantic-pink)); 
+            border-radius: 10px; 
+        }
+
+        /* ==========================================================================
+           3. CINEMATIC BACKGROUND ENGINE (UNIVERSE)
+           ========================================================================== */
+        #universe-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -10;
+            background: radial-gradient(circle at center, var(--bg-mid) 0%, var(--bg-deep) 100%);
+            overflow: hidden;
+        }
+
+        .floating-star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            pointer-events: none;
+            opacity: 0.3;
+            animation: twinkle var(--duration) infinite ease-in-out;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.4); }
+        }
+
+        /* ==========================================================================
+           4. CUSTOM 3D INTERACTION CURSOR
+           ========================================================================== */
+        #cursor-main {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: var(--moon-glow);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10000;
+            mix-blend-mode: screen;
+            box-shadow: 0 0 20px var(--moon-glow);
+            transition: transform 0.1s ease;
+        }
+
+        #cursor-trail {
+            position: fixed;
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--romantic-pink);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transition: all 0.2s var(--transition-med);
+        }
+
+        /* ==========================================================================
+           5. MOON GATE (LOCK SYSTEM)
+           ========================================================================== */
+        #moon-gate-scene {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-deep);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9000;
+            transition: opacity 1.5s var(--transition-slow);
+        }
+
+        .cinematic-moon {
+            width: 260px;
+            height: 260px;
+            background-image: url('https://instasize.com/p/f29633c3f0548ce25cf28cdb9dbbc910326e6967260370cc29e428b8214b8aa7');
+            background-size: cover;
+            background-position: center;
+            border-radius: 50%;
+            box-shadow: 0 0 80px rgba(201, 214, 255, 0.4), inset -20px -20px 50px rgba(0,0,0,0.8);
+            margin-bottom: 50px;
+            position: relative;
+            animation: moonFloat 6s infinite ease-in-out;
+        }
+
+        @keyframes moonFloat {
+            0%, 100% { transform: translateY(0) scale(1); box-shadow: 0 0 60px rgba(201, 214, 255, 0.4); }
+            50% { transform: translateY(-25px) scale(1.04); box-shadow: 0 0 110px rgba(201, 214, 255, 0.7); }
+        }
+
+        .pass-card {
+            text-align: center;
+            background: var(--glass-bg);
+            backdrop-filter: blur(25px);
+            padding: 40px;
+            border-radius: 30px;
+            border: 1px solid var(--glass-border);
+            width: 380px;
+            animation: slideUpFade 1s var(--ease-out-back);
+        }
+
+        @keyframes slideUpFade {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .pass-card h2 {
+            font-family: var(--font-heading);
+            font-weight: 300;
+            letter-spacing: 3px;
+            margin-bottom: 30px;
+            color: var(--pearl-white);
+        }
+
+        .input-group { position: relative; width: 100%; }
+
+        #password-field {
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid var(--moon-glow);
+            color: white;
+            font-size: 1.6rem;
+            text-align: center;
+            width: 100%;
+            outline: none;
+            letter-spacing: 10px;
+            padding: 10px 0;
+            transition: var(--transition-med);
+        }
+
+        #password-field:focus {
+            border-bottom-color: var(--romantic-pink);
+            filter: drop-shadow(0 0 8px var(--romantic-pink));
+        }
+
+        .error-hint {
+            font-family: var(--font-love);
+            margin-top: 15px;
+            color: var(--romantic-pink);
+            font-size: 1.3rem;
+            opacity: 0;
+            height: 20px;
+            transition: 0.4s;
+        }
+
+        /* ==========================================================================
+           6. FIREWORKS & CRACKERS CANVAS
+           ========================================================================== */
+        #fx-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 8000;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="universe-layer"></div>
+    <canvas id="fx-canvas"></canvas>
+
+    <div id="cursor-main"></div>
+    <div id="cursor-trail"></div>
+
+    <div id="moon-gate-scene">
+        <div class="cinematic-moon"></div>
+        <div class="pass-card">
+            <h2>Vijju's Universe</h2>
+            <div class="input-group">
+                <input type="password" id="password-field" maxlength="10" placeholder="••••••••">
+            </div>
+            <p id="error-txt" class="error-hint">Wrong touch maa... 🙃</p>
+        </div>
+    </div>
+
+    <div id="global-wrapper" style="display: none; opacity: 0;">
+        </div>
+
+    <script>
+        /* 1. Star Generation */
+        function createStarfield() {
+            const layer = document.getElementById('universe-layer');
+            for(let i = 0; i < 250; i++) {
+                const s = document.createElement('div');
+                s.className = 'floating-star';
+                const size = Math.random() * 2.5 + 'px';
+                s.style.width = s.style.height = size;
+                s.style.top = Math.random() * 100 + '%';
+                s.style.left = Math.random() * 100 + '%';
+                s.style.setProperty('--duration', (Math.random() * 4 + 2) + 's');
+                layer.appendChild(s);
+            }
+        }
+
+        /* 2. Cursor Engine */
+        const cMain = document.getElementById('cursor-main');
+        const cTrail = document.getElementById('cursor-trail');
+        document.addEventListener('mousemove', (e) => {
+            cMain.style.left = e.clientX + 'px';
+            cMain.style.top = e.clientY + 'px';
+            setTimeout(() => {
+                cTrail.style.left = (e.clientX - 10) + 'px';
+                cTrail.style.top = (e.clientY - 10) + 'px';
+            }, 50);
+        });
+
+        /* 3. Fireworks Engine */
+        const canvas = document.getElementById('fx-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        window.addEventListener('resize', () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; });
+        canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+
+        class Particle {
+            constructor(x, y, color) {
+                this.x = x; this.y = y; this.color = color;
+                this.vel = { x: (Math.random() - 0.5) * 12, y: (Math.random() - 0.5) * 12 };
+                this.alpha = 1;
+                this.friction = 0.96;
+            }
+            update() { this.vel.x *= this.friction; this.vel.y *= this.friction; this.x += this.vel.x; this.y += this.vel.y; this.alpha -= 0.012; }
+            draw() {
+                ctx.save(); ctx.globalAlpha = this.alpha; ctx.beginPath();
+                ctx.arc(this.x, this.y, 2.5, 0, Math.PI * 2); ctx.fillStyle = this.color; ctx.fill(); ctx.restore();
+            }
+        }
+
+        function launchCrackers(x, y) {
+            const palette = ['#FF8FB1', '#C9D6FF', '#FFD700', '#FFFFFF'];
+            for(let i = 0; i < 50; i++) particles.push(new Particle(x, y, palette[Math.floor(Math.random()*palette.length)]));
+        }
+
+        function loop() {
+            ctx.clearRect(0,0,canvas.width,canvas.height);
+            particles.forEach((p, i) => { if(p.alpha <= 0) particles.splice(i, 1); else { p.update(); p.draw(); } });
+            requestAnimationFrame(loop);
+        }
+        loop();
+
+        window.addEventListener('click', (e) => launchCrackers(e.clientX, e.clientY));
+
+        /* 4. Password Check */
+        const pField = document.getElementById('password-field');
+        pField.addEventListener('input', (e) => {
+            if(e.target.value === '17-08-2026') {
+                launchCrackers(window.innerWidth/2, window.innerHeight/2);
+                document.getElementById('moon-gate-scene').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('moon-gate-scene').style.display = 'none';
+                    const wrap = document.getElementById('global-wrapper');
+                    wrap.style.display = 'block';
+                    setTimeout(() => wrap.style.opacity = '1', 100);
+                }, 1500);
+            }
+        });
+
+        window.onload = createStarfield;
+    </script>
+</body>
+</html>
+<style>
+    /* ==========================================================================
+       7. PROFESSIONAL NAVIGATION (GLASSMORPHISM)
+       ========================================================================== */
+    .nav-container {
+        position: fixed;
+        top: 25px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 85%;
+        max-width: 900px;
+        height: 65px;
+        background: var(--glass-bg);
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        border: 1px solid var(--glass-border);
+        border-radius: 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 35px;
+        z-index: 5000;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        transition: var(--transition-med);
+    }
+
+    .nav-logo {
+        font-family: var(--font-love);
+        font-size: 1.8rem;
+        color: var(--moon-glow);
+        text-shadow: 0 0 10px rgba(201, 214, 255, 0.4);
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: var(--pearl-white);
+        font-size: 0.85rem;
+        font-weight: 300;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        transition: 0.3s ease;
+        position: relative;
+    }
+
+    .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background: var(--romantic-pink);
+        transition: 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        color: var(--romantic-pink);
+        text-shadow: 0 0 8px var(--romantic-pink);
+    }
+
+    .nav-links a:hover::after {
+        width: 100%;
+    }
+
+    /* ==========================================================================
+       8. HERO SECTION (ULTRA-PREMIUM REVEAL)
+       ========================================================================== */
+    .hero-section {
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero-title-container {
+        margin-bottom: 20px;
+        perspective: 1000px;
+    }
+
+    .hero-h1 {
+        font-family: var(--font-heading);
+        font-size: clamp(2.5rem, 8vw, 5.5rem);
+        color: var(--pearl-white);
+        letter-spacing: -2px;
+        line-height: 1.1;
+    }
+
+    /* Letter reveal animation classes */
+    .char {
+        display: inline-block;
+        opacity: 0;
+        transform: translateY(100px) rotateX(-90deg);
+        transition: transform 1.2s cubic-bezier(0.23, 1, 0.32, 1), opacity 1.2s ease;
+    }
+
+    .char.revealed {
+        opacity: 1;
+        transform: translateY(0) rotateX(0deg);
+    }
+
+    .hero-subtitle {
+        font-family: var(--font-love);
+        font-size: clamp(1.5rem, 4vw, 2.5rem);
+        color: var(--moon-glow);
+        margin-top: 15px;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 1.5s ease 1s; /* Delayed after title */
+    }
+
+    .hero-subtitle.revealed {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .hero-scroll-indicator {
+        position: absolute;
+        bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        opacity: 0;
+        animation: fadeIn 2s forwards 3s;
+    }
+
+    .mouse-icon {
+        width: 25px;
+        height: 40px;
+        border: 2px solid var(--pearl-white);
+        border-radius: 15px;
+        position: relative;
+    }
+
+    .mouse-wheel {
+        width: 4px;
+        height: 8px;
+        background: var(--romantic-pink);
+        position: absolute;
+        top: 8px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 2px;
+        animation: scrollWheel 2s infinite;
+    }
+
+    @keyframes scrollWheel {
+        0% { transform: translate(-50%, 0); opacity: 1; }
+        100% { transform: translate(-50%, 15px); opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+        to { opacity: 0.6; }
+    }
+</style>
+
+<div id="global-wrapper" style="display: none; opacity: 0;">
+    
+    <nav class="nav-container">
+        <div class="nav-logo">Vijju 🌙</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#game">Challenge</a></li>
+            <li><a href="#reasons">Reasons</a></li>
+            <li><a href="#celebrate">Celebrate</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-title-container">
+            <h1 id="hero-title" class="hero-h1">Happy Birthday Vijjuluuuuu 🎀 🤍</h1>
+        </div>
+        <p id="hero-subtitle" class="hero-subtitle">You are my moon in every dark night 🙂🌙✨</p>
+        
+        <div class="hero-scroll-indicator">
+            <div class="mouse-icon">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span style="font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase;">Scroll Down</span>
+        </div>
+    </section>
+
+    </div>
+
+<script>
+    /* --- HERO REVEAL ENGINE --- */
+    function initHeroAnimation() {
+        const title = document.getElementById('hero-title');
+        const text = title.innerText;
+        title.innerHTML = ''; // Clear for char injection
+
+        // Inject span for each character for cinematic reveal
+        [...text].forEach((char, i) => {
+            const span = document.createElement('span');
+            span.innerText = char === ' ' ? '\u00A0' : char; // Handle spaces
+            span.className = 'char';
+            span.style.transitionDelay = (i * 0.05) + 's';
+            title.appendChild(span);
+        });
+
+        // Trigger reveal after a slight delay
+        setTimeout(() => {
+            const chars = document.querySelectorAll('.char');
+            chars.forEach(c => c.classList.add('revealed'));
+            document.getElementById('hero-subtitle').classList.add('revealed');
+        }, 500);
+    }
+
+    /* --- UPDATE THE PASSWORD SUCCESS LOGIC IN PART 1 --- */
+    // Change the inside of the if(e.target.value === '17-08-2026') block:
+
+    if(e.target.value === '17-08-2026') {
+        launchCrackers(window.innerWidth/2, window.innerHeight/2);
+        document.getElementById('moon-gate-scene').style.opacity = '0';
+        setTimeout(() => {
+            document.getElementById('moon-gate-scene').style.display = 'none';
+            const wrap = document.getElementById('global-wrapper');
+            wrap.style.display = 'block';
+            setTimeout(() => {
+                wrap.style.opacity = '1';
+                initHeroAnimation(); // Trigger the premium reveal
+            }, 100);
+        }, 1500);
+    }
+</script>
+<style>
+    /* ==========================================================================
+       9. JOURNEY SECTION (REVERSE 3D CARD ENGINE)
+       ========================================================================== */
+    .journey-section {
+        padding: 120px 20px;
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+        position: relative;
+    }
+
+    .journey-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 50px;
+        perspective: 2000px; /* Essential for 3D depth */
+        margin-top: 60px;
+    }
+
+    /* The 3D Card Wrapper */
+    .journey-card-wrapper {
+        height: 500px;
+        cursor: pointer;
+        position: relative;
+        transform-style: preserve-3d;
+        transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        /* START IN REVERSE STATE */
+        transform: rotateY(180deg);
+    }
+
+    /* Flip to Front on Click (handled by JS) */
+    .journey-card-wrapper.flipped {
+        transform: rotateY(0deg);
+    }
+
+    .journey-card-side {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 30px;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid var(--glass-border);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        transition: box-shadow 0.5s ease;
+    }
+
+    /* FRONT SIDE (Content) */
+    .journey-card-front {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(20px);
+        transform: rotateY(0deg);
+        z-index: 2;
+    }
+
+    /* BACK SIDE (Initial Visual) */
+    .journey-card-back {
+        background: linear-gradient(135deg, var(--bg-mid), var(--bg-light));
+        backdrop-filter: blur(10px);
+        transform: rotateY(180deg);
+        z-index: 1;
+        border: 2px solid var(--romantic-pink);
+    }
+
+    .journey-card-wrapper:hover .journey-card-side {
+        box-shadow: 0 0 40px rgba(255, 143, 177, 0.2);
+    }
+
+    /* Content Styling */
+    .card-icon {
+        font-size: 3rem;
+        margin-bottom: 25px;
+        filter: drop-shadow(0 0 10px var(--romantic-pink));
+    }
+
+    .card-title {
+        font-family: var(--font-heading);
+        font-size: 2.2rem;
+        color: var(--romantic-pink);
+        margin-bottom: 20px;
+    }
+
+    .card-text {
+        font-family: var(--font-body);
+        font-size: 0.95rem;
+        line-height: 1.8;
+        color: #e0e0e0;
+        text-align: left;
+    }
+
+    .back-instruction {
+        font-family: var(--font-love);
+        font-size: 2rem;
+        color: var(--pearl-white);
+        text-align: center;
+        animation: pulseText 2s infinite;
+    }
+
+    @keyframes pulseText {
+        0%, 100% { opacity: 0.5; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.05); }
+    }
+</style>
+
+<section id="journey" class="journey-section">
+    <h2 class="section-title">in this journey ✨</h2>
+    
+    <div class="journey-grid">
+        
+        <div class="journey-card-wrapper" onclick="this.classList.toggle('flipped')">
+            <div class="journey-card-side journey-card-front">
+                <div class="card-icon">🎒</div>
+                <h3 class="card-title">in school days</h3>
+                <p class="card-text">
+                    aa days lo spend vesey vibe excellent level maa... Chances gani untey definitely previous days ki velli malli nitho spend chesey time malli chestha 🫠🙃... Ee sari mistakes correct chesukunta... But reality lo avvadhu 🫠.. kani perledhu ley fullfill cheyadaniki Na vijjuluuuuuuu undhi ga ❤️🙃✨🎀
+                </p>
+            </div>
+            <div class="journey-card-side journey-card-back">
+                <div class="back-instruction">Click to reveal<br>our beginning 🕰️</div>
+            </div>
+        </div>
+
+        <div class="journey-card-wrapper" onclick="this.classList.toggle('flipped')">
+            <div class="journey-card-side journey-card-front">
+                <div class="card-icon">🌙</div>
+                <h3 class="card-title">your value 🌙</h3>
+                <p class="card-text">
+                    small example to describe your value ❤️🙃..if andaru niku against ga undi ..you are wrong ani chepthey... Nenu ni kosam vachi fight chesi ..nv Right ani prove chestha ani ....elanti sollu dialogues kottanu ... kani ni side nunchi ni kosam always stand tesukoni ...nv Right ani prove cheyadaniki na 100% efforts ni kosam pedatha maaa 🙂 because you are my always 1st priority maa ❤️... Already chala times Cheppa... Edhi matram maradhu maa...one and only first priority 🩷🎀...if contracts midha sign cheyamantey chepu chestha 😁..new persons vachina 2nd place varakey maa 🙃...
+                </p>
+            </div>
+            <div class="journey-card-side journey-card-back">
+                <div class="back-instruction">Click to see<br>how much you matter 💎</div>
+            </div>
+        </div>
+
+        <div class="journey-card-wrapper" onclick="this.classList.toggle('flipped')">
+            <div class="journey-card-side journey-card-front">
+                <div class="card-icon">👰</div>
+                <h3 class="card-title">My Жена birthday 🫠✨</h3>
+                <p class="card-text">
+                    offcourse this day too special niku because ma picchi puttindhi kabbatti...and okati cheppali maa ...every year niku Chepadaniki try chesa...but chala kocham kocham ayindhi...this year happy ga wishes chepthunna... Happy Birthday Dear Vijju ❤️🙃
+                </p>
+            </div>
+            <div class="journey-card-side journey-card-back">
+                <div class="back-instruction">Click for my<br>special birthday note 🎂</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<style>
+    /* ==========================================================================
+       10. GAME SECTION (CHALLENGE TO MY GOLD)
+       ========================================================================== */
+    .game-section {
+        padding: 100px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: radial-gradient(circle at center, rgba(28, 31, 74, 0.4) 0%, transparent 70%);
+    }
+
+    .game-container {
+        position: relative;
+        background: var(--glass-bg);
+        backdrop-filter: blur(20px);
+        border: 1px solid var(--glass-border);
+        border-radius: 30px;
+        padding: 40px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    .game-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 110px);
+        grid-template-rows: repeat(3, 110px);
+        gap: 15px;
+        perspective: 1000px;
+    }
+
+    .game-cell {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid var(--glass-border);
+        border-radius: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2.5rem;
+        cursor: pointer;
+        transition: all 0.4s var(--ease-out-back);
+        transform-style: preserve-3d;
+    }
+
+    .game-cell:hover {
+        background: rgba(255, 255, 255, 0.08);
+        transform: translateZ(20px);
+        border-color: var(--romantic-pink);
+        box-shadow: 0 0 20px rgba(255, 143, 177, 0.2);
+    }
+
+    .game-cell.heart {
+        color: var(--romantic-pink);
+        text-shadow: 0 0 15px var(--romantic-pink);
+    }
+
+    .game-cell.moon {
+        color: var(--moon-glow);
+        text-shadow: 0 0 15px var(--moon-glow);
+    }
+
+    /* Professional Modal Popup */
+    .game-popup-overlay {
+        position: fixed;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: rgba(11, 16, 38, 0.9);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 10000;
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.5s ease;
+    }
+
+    .game-popup-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .game-popup-card {
+        background: var(--bg-mid);
+        border: 2px solid var(--romantic-pink);
+        padding: 50px;
+        border-radius: 40px;
+        text-align: center;
+        transform: scale(0.7);
+        transition: 0.6s var(--ease-out-back);
+        box-shadow: 0 0 50px var(--romantic-pink);
+    }
+
+    .game-popup-overlay.active .game-popup-card {
+        transform: scale(1);
+    }
+
+    .game-popup-card h2 {
+        font-family: var(--font-heading);
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+
+    .game-popup-card p {
+        font-family: var(--font-love);
+        font-size: 1.8rem;
+        color: var(--moon-glow);
+    }
+
+    .game-reset-btn {
+        margin-top: 30px;
+        padding: 12px 35px;
+        background: transparent;
+        border: 1px solid var(--romantic-pink);
+        color: var(--pearl-white);
+        border-radius: 30px;
+        cursor: pointer;
+        font-family: var(--font-body);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        transition: 0.3s;
+    }
+
+    .game-reset-btn:hover {
+        background: var(--romantic-pink);
+        color: var(--bg-deep);
+        box-shadow: 0 0 20px var(--romantic-pink);
+    }
+</style>
+
+<section id="game" class="game-section">
+    <h2 class="section-title">challenge to my gold💛</h2>
+    
+    <div class="game-container">
+        <div class="game-grid" id="ttt-grid">
+            <div class="game-cell" data-index="0"></div>
+            <div class="game-cell" data-index="1"></div>
+            <div class="game-cell" data-index="2"></div>
+            <div class="game-cell" data-index="3"></div>
+            <div class="game-cell" data-index="4"></div>
+            <div class="game-cell" data-index="5"></div>
+            <div class="game-cell" data-index="6"></div>
+            <div class="game-cell" data-index="7"></div>
+            <div class="game-cell" data-index="8"></div>
+        </div>
+    </div>
+
+    <button class="game-reset-btn" onclick="resetGame()">Reset Challenge</button>
+</section>
+
+<div class="game-popup-overlay" id="game-modal">
+    <div class="game-popup-card">
+        <h2 id="win-title">Winner!</h2>
+        <p id="win-msg"></p>
+        <button class="game-reset-btn" onclick="closeGameModal()">Play Again maa ❤️</button>
+    </div>
+</div>
+
+<script>
+    /* --- TIC TAC TOE ENGINE --- */
+    let board = ["", "", "", "", "", "", "", "", ""];
+    let gameIsActive = true;
+    const cells = document.querySelectorAll('.game-cell');
+
+    cells.forEach(cell => {
+        cell.addEventListener('click', () => {
+            const index = cell.getAttribute('data-index');
+            if (board[index] === "" && gameIsActive) {
+                // Vijju (User) is always Heart
+                playMove(index, "heart");
+                if (gameIsActive) {
+                    setTimeout(aiMove, 600); // Bot (Titan) moves
+                }
+            }
+        });
+    });
+
+    function playMove(index, player) {
+        board[index] = player;
+        const cell = document.querySelector(`.game-cell[data-index="${index}"]`);
+        cell.innerText = player === "heart" ? "❤️" : "🌙";
+        cell.classList.add(player);
+        
+        checkGameResult();
+    }
+
+    function aiMove() {
+        if (!gameIsActive) return;
+        const emptyCells = board.map((v, i) => v === "" ? i : null).filter(v => v !== null);
+        if (emptyCells.length > 0) {
+            const randomIndex = emptyCells[Math.floor(Math.random() * emptyCells.length)];
+            playMove(randomIndex, "moon");
+        }
+    }
+
+    function checkGameResult() {
+        const winPatterns = [
+            [0,1,2], [3,4,5], [6,7,8], [0,3,6], [1,4,7], [2,5,8], [0,4,8], [2,4,6]
+        ];
+
+        for (let pattern of winPatterns) {
+            const [a, b, c] = pattern;
+            if (board[a] && board[a] === board[b] && board[a] === board[c]) {
+                gameIsActive = false;
+                triggerWinnerPopup(board[a]);
+                return;
+            }
+        }
+
+        if (!board.includes("")) {
+            gameIsActive = false;
+            triggerWinnerPopup("draw");
+        }
+    }
+
+    function triggerWinnerPopup(winner) {
+        const modal = document.getElementById('game-modal');
+        const title = document.getElementById('win-title');
+        const msg = document.getElementById('win-msg');
+
+        // Professional Fireworks trigger
+        launchCrackers(window.innerWidth/2, window.innerHeight/2);
+        setTimeout(() => launchCrackers(window.innerWidth/3, window.innerHeight/3), 300);
+        setTimeout(() => launchCrackers(window.innerWidth/1.5, window.innerHeight/1.5), 600);
+
+        if (winner === "heart") {
+            title.innerHTML = "congratulations viraajitha ❤️";
+            msg.innerText = "nv titan's heart geluchukunnav ✨🎀";
+        } else if (winner === "moon") {
+            title.innerHTML = "congratulations viraajitha 🌙";
+            msg.innerText = "nv titan ney geluchukunnav 😁";
+        } else {
+            title.innerHTML = "It's a Tie! 🤍";
+            msg.innerText = "Mana iddari love equal ga undi maa!";
+        }
+
+        modal.classList.add('active');
+    }
+
+    function closeGameModal() {
+        document.getElementById('game-modal').classList.remove('active');
+        resetGame();
+    }
+
+    function resetGame() {
+        board = ["", "", "", "", "", "", "", "", ""];
+        gameIsActive = true;
+        cells.forEach(cell => {
+            cell.innerText = "";
+            cell.classList.remove('heart', 'moon');
+        });
+    }
+</script>
+<style>
+    /* ==========================================================================
+       11. HIDDEN PROMISE SECTION (50-CLICK INTERACTION)
+       ========================================================================== */
+    .hidden-promise-section {
+        padding: 100px 20px;
+        text-align: center;
+        background: radial-gradient(circle at bottom, rgba(255, 143, 177, 0.1) 0%, transparent 70%);
+    }
+
+    .promise-clicker-box {
+        margin: 40px auto;
+        position: relative;
+        width: 150px;
+        height: 150px;
+    }
+
+    .promise-orb {
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle at 30% 30%, var(--romantic-pink), #ff4d4d);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 3.5rem;
+        cursor: pointer;
+        box-shadow: 0 0 30px var(--romantic-pink), inset -5px -5px 15px rgba(0,0,0,0.3);
+        transition: transform 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        user-select: none;
+        animation: orbGlow 3s infinite ease-in-out;
+    }
+
+    @keyframes orbGlow {
+        0%, 100% { box-shadow: 0 0 30px var(--romantic-pink); }
+        50% { box-shadow: 0 0 60px var(--romantic-pink); }
+    }
+
+    .promise-orb:active {
+        transform: scale(0.9);
+    }
+
+    .click-counter-text {
+        font-family: var(--font-heading);
+        font-size: 4rem;
+        margin-top: 20px;
+        color: var(--pearl-white);
+        text-shadow: 0 0 10px var(--romantic-pink);
+    }
+
+    /* Secret Modal Styling for Promise */
+    #promise-modal .modal-content {
+        max-width: 700px;
+        max-height: 80vh;
+        overflow-y: auto;
+        text-align: left;
+    }
+
+    .promise-content-text {
+        font-family: var(--font-body);
+        font-size: 1rem;
+        line-height: 1.8;
+        white-space: pre-wrap; /* Maintains your line breaks */
+    }
+
+    /* ==========================================================================
+       12. REASONS I LOVE YOU (3D TILT CARDS)
+       ========================================================================== */
+    .reasons-section {
+        padding: 120px 20px;
+    }
+
+    .reasons-container {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .reason-tilt-card {
+        width: 100%;
+        background: var(--glass-bg);
+        backdrop-filter: blur(15px);
+        border: 1px solid var(--glass-border);
+        border-radius: 25px;
+        padding: 40px;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        transform-style: preserve-3d;
+        transition: transform 0.1s ease, border-color 0.4s ease;
+    }
+
+    .reason-tilt-card:hover {
+        border-color: var(--romantic-pink);
+        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    }
+
+    .reason-icon-circle {
+        flex-shrink: 0;
+        width: 80px;
+        height: 80px;
+        background: rgba(255, 143, 177, 0.1);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+        transform: translateZ(30px);
+    }
+
+    .reason-desc {
+        font-family: var(--font-serif);
+        font-size: 1.15rem;
+        line-height: 1.6;
+        transform: translateZ(20px);
+    }
+</style>
+
+<section id="hidden" class="hidden-promise-section">
+    <h2 class="section-title">A Hidden Promise</h2>
+    <p style="opacity: 0.8; font-size: 1.1rem;">naa kosam slow ga 50 clicks chey maa 🤌🏻<br>second ki one click chey</p>
+    
+    <div class="promise-clicker-box">
+        <div class="promise-orb" id="promise-orb" onclick="handlePromiseClick()">❤️</div>
+    </div>
+    
+    <div class="click-counter-text" id="click-counter">50</div>
+</section>
+
+<section id="reasons" class="reasons-section">
+    <h2 class="section-title">Reasons i love you</h2>
+    
+    <div class="reasons-container">
+        <div class="reason-tilt-card" onmousemove="tiltEffect(event, this)" onmouseleave="resetTilt(this)">
+            <div class="reason-icon-circle">🤍</div>
+            <p class="reason-desc">3yrs+ nunchi chusthunna maa... I know about you... Seriously some mistakes chesina...you are always good to me... Nenu aytey ni dagaraki nunchi loyality expect chesthunna maa..adhi esthav ani always waiting 🙂🤍✨</p>
+        </div>
+
+        <div class="reason-tilt-card" onmousemove="tiltEffect(event, this)" onmouseleave="resetTilt(this)">
+            <div class="reason-icon-circle">👑</div>
+            <p class="reason-desc">Beauty avasaram ledhu anukuney nenu ...ni beauty tho felt ayyela chesav 🫠❤️... Nv na kallaki always oka Princess 👑</p>
+        </div>
+
+        <div class="reason-tilt-card" onmousemove="tiltEffect(event, this)" onmouseleave="resetTilt(this)">
+            <div class="reason-icon-circle">❤️</div>
+            <p class="reason-desc">ninu love cheyadaniki inko reason anti antey you are my Vijju ❤️ kabatti</p>
+        </div>
+    </div>
+</section>
+
+<div class="game-popup-overlay" id="promise-modal">
+    <div class="game-popup-card" style="max-width: 650px; text-align: left;">
+        <h2 style="text-align: center; border-bottom: 1px solid var(--glass-border); padding-bottom: 15px;">A hidden promise</h2>
+        <div class="promise-content-text">
+Time maarina, situations maarina,
+naa love ni eppudu marchanu maa...
+Nee hand hold chesi...
+Night time empty road lo moon chusthu nadichey day kosam waiting...
+Ee life key kadhu .. Pathi janma ki nithoney unali ani undhi...
+
+nenu ninu choose chesukovadam lo thappu ledu ani always anipistundhi... But konni times lo chala struggle aya ni first kiss 🤧... But it's ok ley inka ala cheyavu ani trust chesthunnaa... Childhood mistakes ley avi.. Me tooo chesa ga too regret ga feel avutunna... 
+
+Maa okati cheptunna... Appudey nenu ..nv kiss chesav ani blame chesthey..nv kuda blame chey maa ... Appudey slient avutha... Leave maa .. Past lo chesina mistakes correct chesukolemu ga 🫠...
+
+Always ready to accept you vijju ❤️ in any situation... 
+One day Ardham chesukuntavv ley maa...
+Waiting for you ...
+Life long nitho unta ...
+Finally I love you Vijju ❤️...
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <button class="game-reset-btn" onclick="closePromiseModal()">I Promise Forever ❤️</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    /* --- HIDDEN PROMISE LOGIC --- */
+    let pClicks = 50;
+    const clickDisplay = document.getElementById('click-counter');
+    const orb = document.getElementById('promise-orb');
+
+    function handlePromiseClick() {
+        if (pClicks > 0) {
+            pClicks--;
+            clickDisplay.innerText = pClicks;
+            
+            // Interaction visual
+            triggerCrackers(orb.getBoundingClientRect().left + 50, orb.getBoundingClientRect().top + 50);
+
+            if (pClicks === 0) {
+                setTimeout(() => {
+                    document.getElementById('promise-modal').classList.add('active');
+                    launchCrackers(window.innerWidth/2, window.innerHeight/2);
+                }, 500);
+            }
+        }
+    }
+
+    function closePromiseModal() {
+        document.getElementById('promise-modal').classList.remove('active');
+    }
+
+    /* --- 3D TILT EFFECT LOGIC --- */
+    function tiltEffect(e, card) {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        
+        const rotateX = (centerY - y) / 15;
+        const rotateY = (x - centerX) / 15;
+        
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+    }
+
+    function resetTilt(card) {
+        card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+    }
+</script>
+<style>
+    /* ==========================================================================
+       13. COUNTDOWN SECTION (DUAL TRACKER)
+       ========================================================================== */
+    .countdown-section {
+        padding: 100px 20px;
+        background: radial-gradient(circle at top, rgba(59, 47, 107, 0.2), transparent);
+    }
+
+    .timer-wrapper {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .timer-block {
+        background: var(--glass-bg);
+        backdrop-filter: blur(15px);
+        border: 1px solid var(--glass-border);
+        padding: 25px;
+        border-radius: 20px;
+        min-width: 130px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        transition: var(--transition-med);
+    }
+
+    .timer-block:hover {
+        transform: translateY(-10px);
+        border-color: var(--romantic-pink);
+    }
+
+    .timer-val {
+        font-family: var(--font-heading);
+        font-size: 3.5rem;
+        display: block;
+        color: var(--moon-glow);
+        text-shadow: 0 0 15px rgba(201, 214, 255, 0.5);
+    }
+
+    .timer-label {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        opacity: 0.7;
+    }
+
+    .special-day-box {
+        margin-top: 80px;
+        padding: 40px;
+        border-radius: 30px;
+        border: 1px dashed var(--glass-border);
+        max-width: 600px;
+        text-align: center;
+    }
+
+    /* ==========================================================================
+       14. CINEMATIC LETTER (TYPEWRITER)
+       ========================================================================== */
+    .letter-section {
+        padding: 120px 20px;
+    }
+
+    .letter-paper {
+        background: #fff;
+        color: #2c3e50;
+        width: 100%;
+        max-width: 750px;
+        margin: 0 auto;
+        padding: 60px;
+        border-radius: 5px;
+        box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        position: relative;
+        transform: rotate(-1deg);
+        transition: transform 0.5s ease;
+    }
+
+    .letter-paper:hover {
+        transform: rotate(0deg);
+    }
+
+    .letter-paper::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: repeating-linear-gradient(transparent, transparent 31px, #e1e1e1 31px, #e1e1e1 32px);
+        pointer-events: none;
+    }
+
+    .letter-text {
+        font-family: var(--font-love);
+        font-size: 1.8rem;
+        line-height: 32px;
+        position: relative;
+        z-index: 1;
+        min-height: 400px;
+    }
+
+    /* ==========================================================================
+       15. HORIZONTAL GALLERY (SIDE-SCROLL)
+       ========================================================================== */
+    .gallery-container {
+        width: 100%;
+        overflow-x: auto;
+        display: flex;
+        gap: 30px;
+        padding: 40px 10%;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none; /* Hide scrollbar for clean look */
+    }
+
+    .gallery-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .gallery-item {
+        flex: 0 0 350px;
+        height: 500px;
+        border-radius: 25px;
+        overflow: hidden;
+        scroll-snap-align: center;
+        border: 2px solid var(--glass-border);
+        transition: transform 0.5s ease;
+        position: relative;
+    }
+
+    .gallery-item:hover {
+        transform: scale(1.05);
+        border-color: var(--romantic-pink);
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .gallery-item::after {
+        content: '';
+        position: absolute;
+        bottom: 0; left: 0; width: 100%; height: 40%;
+        background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    }
+</style>
+
+<section id="countdown" class="countdown-section">
+    <h2 class="section-title">Vijju birthday</h2>
+    
+    <div class="timer-wrapper" id="bday-clock">
+        <div class="timer-block">
+            <span class="timer-val" id="days">00</span>
+            <span class="timer-label">Days</span>
+        </div>
+        <div class="timer-block">
+            <span class="timer-val" id="hours">00</span>
+            <span class="timer-label">Hours</span>
+        </div>
+        <div class="timer-block">
+            <span class="timer-val" id="minutes">00</span>
+            <span class="timer-label">Mins</span>
+        </div>
+        <div class="timer-block">
+            <span class="timer-val" id="seconds">00</span>
+            <span class="timer-label">Secs</span>
+        </div>
+    </div>
+
+    <div class="special-day-box">
+        <h3 style="font-family: var(--font-heading); color: var(--romantic-pink); margin-bottom: 20px;">special day 🫶🏻</h3>
+        <p style="opacity: 0.8; margin-bottom: 20px;">17-08-2026 Countdown</p>
+        <div id="august-timer" style="font-size: 2rem; font-family: var(--font-serif); color: var(--moon-glow);"></div>
+    </div>
+</section>
+
+<section id="letter" class="letter-section">
+    <h2 class="section-title">My Heart to Yours</h2>
+    <div class="letter-paper">
+        <div class="letter-text" id="typewriter-letter"></div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">Captured Magic</h2>
+    <p style="text-align: center; opacity: 0.6; margin-bottom: 30px;">← Scroll side to see our magic →</p>
+    <div class="gallery-container">
+        <div class="gallery-item"><img src="https://picsum.photos/400/600?random=11"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/400/600?random=12"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/400/600?random=13"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/400/600?random=14"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/400/600?random=15"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/400/600?random=16"></div>
+    </div>
+</section>
+
+<script>
+    /* --- DUAL COUNTDOWN ENGINE --- */
+    function updateTimers() {
+        const now = new Date().getTime();
+        const bdayDate = new Date("February 22, 2026 00:00:00").getTime();
+        const augDate = new Date("August 17, 2026 00:00:00").getTime();
+
+        // 1. Birthday Countdown Logic
+        const diff1 = bdayDate - now;
+        const bdayContainer = document.getElementById('bday-clock');
+
+        if (diff1 <= 0) {
+            bdayContainer.innerHTML = `<h2 style="font-family: var(--font-heading); font-size: 5rem; color: var(--romantic-pink); animation: glowPulse 2s infinite;">I LOVE YOU</h2>`;
+        } else {
+            document.getElementById('days').innerText = Math.floor(diff1 / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
+            document.getElementById('hours').innerText = Math.floor((diff1 % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
+            document.getElementById('minutes').innerText = Math.floor((diff1 % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
+            document.getElementById('seconds').innerText = Math.floor((diff1 % (1000 * 60)) / 1000).toString().padStart(2, '0');
+        }
+
+        // 2. August Special Countdown Logic
+        const diff2 = augDate - now;
+        const augDisplay = document.getElementById('august-timer');
+        if (diff2 <= 0) {
+            augDisplay.innerText = "The day has arrived! 💍";
+        } else {
+            const d = Math.floor(diff2 / (1000 * 60 * 60 * 24));
+            augDisplay.innerText = `${d} Days to go... 🤍`;
+        }
+    }
+    setInterval(updateTimers, 1000);
+
+    /* --- TYPEWRITER LETTER LOGIC --- */
+    const letterContent = `Dearest Vijju,\n\nNuvey cheppav ga the moon has no light of its own ani..adhi sun midha depend ayi untundhi ani cheppav... Ala aytey you are my sun and every happy moment I have is just a reflection of your beautiful soul.\n\nHappy birthday my one...ee day motham happy ga navvuthu undu... Adhey nv Naku echey chala manchi party 🙃🤍.ok na... Be like a lady tiger 😁\n\nOnces again Happy Birthday, my Vijju ❤️\n\nAlways yours,\nClose one ❤️`;
+
+    let charIdx = 0;
+    const letterDiv = document.getElementById('typewriter-letter');
+
+    function startLetterTypewriter() {
+        if (charIdx < letterContent.length) {
+            letterDiv.innerHTML += letterContent.charAt(charIdx) === '\n' ? '<br>' : letterContent.charAt(charIdx);
+            charIdx++;
+            setTimeout(startLetterTypewriter, 40);
+        }
+    }
+
+    // Intersection Observer to trigger typewriter when scrolled into view
+    const letterObserver = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting) {
+            startLetterTypewriter();
+            letterObserver.disconnect();
+        }
+    }, { threshold: 0.5 });
+
+    letterObserver.observe(document.getElementById('letter'));
+</script>
+<style>
+    /* ==========================================================================
+       16. INTERACTIVE CAKE & KNIFE SYSTEM
+       ========================================================================== */
+    .cake-cutting-section {
+        padding: 100px 20px;
+        perspective: 1500px;
+        background: radial-gradient(circle at center, rgba(255, 143, 177, 0.05), transparent);
+    }
+
+    .cake-scene {
+        position: relative;
+        width: 400px;
+        height: 450px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        margin: 0 auto;
+        transform-style: preserve-3d;
+    }
+
+    /* Professional 3D Cake Design */
+    .cake-body {
+        position: relative;
+        width: 300px;
+        height: 160px;
+        background: #ff8fb1;
+        border-radius: 20px 20px 10px 10px;
+        box-shadow: 0 15px 0 #e67e9d, 0 25px 50px rgba(0,0,0,0.4);
+        transform: rotateX(10deg);
+        display: flex;
+        justify-content: center;
+        transition: transform 0.5s ease;
+    }
+
+    .cake-topping {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 30px;
+        background: rgba(255, 255, 255, 0.4);
+        border-radius: 20px 20px 0 0;
+        filter: blur(2px);
+    }
+
+    /* Candle System */
+    .candle-stick {
+        position: absolute;
+        top: -60px;
+        width: 14px;
+        height: 60px;
+        background: linear-gradient(to right, #fff, #f0f0f0, #fff);
+        border-radius: 6px;
+        z-index: 5;
+    }
+
+    .candle-flame {
+        position: absolute;
+        top: -35px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 20px;
+        height: 35px;
+        background: radial-gradient(#fff, #ffa500, #ff4500);
+        border-radius: 50% 50% 20% 20%;
+        box-shadow: 0 0 25px #ff4500;
+        animation: flicker 0.1s infinite alternate;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    @keyframes flicker {
+        0% { transform: translateX(-50%) scale(1) rotate(-2deg); }
+        100% { transform: translateX(-50%) scale(1.1) rotate(2deg); }
+    }
+
+    /* The Cinematic Knife */
+    #knife-cursor {
+        position: fixed;
+        width: 80px;
+        height: 80px;
+        pointer-events: none;
+        z-index: 9999;
+        display: none; /* Only shows after flame is out */
+        filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5));
+        transform: translate(-50%, -50%) rotate(-45deg);
+    }
+
+    .cutting-msg-overlay {
+        margin-top: 50px;
+        height: 60px;
+        text-align: center;
+    }
+
+    #cut-text {
+        font-family: var(--font-love);
+        font-size: 2.2rem;
+        color: var(--romantic-pink);
+        text-shadow: 0 0 10px rgba(255, 143, 177, 0.5);
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.5s var(--ease-out-back);
+    }
+
+    #cut-text.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       17. GIFT BOX SURPRISE
+       ========================================================================== */
+    .gift-box-container {
+        padding: 100px 20px;
+        text-align: center;
+    }
+
+    .gift-visual {
+        font-size: 7rem;
+        cursor: pointer;
+        display: inline-block;
+        transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        filter: drop-shadow(0 0 20px var(--romantic-pink));
+        animation: giftBounce 2s infinite;
+    }
+
+    @keyframes giftBounce {
+        0%, 100% { transform: translateY(0) rotate(0); }
+        50% { transform: translateY(-20px) rotate(5deg); }
+    }
+</style>
+
+<section id="celebrate" class="cake-cutting-section">
+    <h2 class="section-title">Make a Wish, Vijju</h2>
+    
+    <div class="cake-scene" id="cake-interaction-zone">
+        <div id="knife-cursor">🔪</div>
+
+        <div class="cake-body" id="main-cake">
+            <div class="cake-topping"></div>
+            <div class="candle-stick">
+                <div class="candle-flame" id="cake-flame" onclick="handleFlameBlow()"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cutting-msg-overlay">
+        <p id="cut-text">Happy Birthday Vijjuluuuuu ❤️</p>
+    </div>
+</section>
+
+<section id="gift-section" class="gift-box-container">
+    <h2 class="section-title">A Special Delivery</h2>
+    <div class="gift-visual" id="gift-box" onclick="handleGiftOpen()">🎁</div>
+    <p style="margin-top: 20px; opacity: 0.7;">Click to see what's inside maa...</p>
+</section>
+
+<script>
+    /* --- CAKE CUTTING ENGINE --- */
+    let flameOut = false;
+    let currentCut = 0;
+    const cutMessages = [
+        "Happy Birthday vijjuluuuuuuu ❤️",
+        "Happy Birthday picchii 🎀",
+        "Happy Birthday my close one 🩷",
+        "ni dreams ani true avvali maa ✨",
+        "i love you vijjuluuuuuuu...ni dream true avvali ani korukunttu...by your picchii"
+    ];
+
+    const knife = document.getElementById('knife-cursor');
+    const cutDisplay = document.getElementById('cut-text');
+    const cakeZone = document.getElementById('cake-interaction-zone');
+
+    function handleFlameBlow() {
+        if(flameOut) return;
+        
+        // Extinguish Flame
+        document.getElementById('cake-flame').style.display = 'none';
+        flameOut = true;
+        
+        // Visual Crackers
+        launchCrackers(window.innerWidth/2, window.innerHeight/2);
+        
+        // Enable Knife
+        knife.style.display = 'block';
+        cutDisplay.innerText = "Now cut the cake maa! 🎂";
+        cutDisplay.classList.add('active');
+
+        // Mouse follow logic for knife
+        document.addEventListener('mousemove', (e) => {
+            if(flameOut) {
+                knife.style.left = e.clientX + 'px';
+                knife.style.top = e.clientY + 'px';
+            }
+        });
+
+        // Cutting clicks on cake area
+        cakeZone.addEventListener('mousedown', (e) => {
+            if(flameOut && currentCut < 5) {
+                performCut(e.clientX, e.clientY);
+            }
+        });
+    }
+
+    function performCut(x, y) {
+        // Cracker effect on cut
+        launchCrackers(x, y);
+        
+        // Update Message
+        cutDisplay.classList.remove('active');
+        
+        setTimeout(() => {
+            cutDisplay.innerText = cutMessages[currentCut];
+            cutDisplay.classList.add('active');
+            currentCut++;
+
+            // Handle Completion
+            if(currentCut === 5) {
+                setTimeout(() => {
+                    knife.style.display = 'none';
+                    launchCrackers(window.innerWidth/2, window.innerHeight/2);
+                }, 1000);
+            }
+        }, 300);
+    }
+
+    /* --- GIFT BOX LOGIC --- */
+    function handleGiftOpen() {
+        const gift = document.getElementById('gift-box');
+        gift.style.animation = 'none';
+        gift.style.transform = 'scale(1.5) rotate(0)';
+        
+        triggerWinnerPopup("Gift Reveal", "reel and pdf is waiting for you 💓");
+        launchCrackers(window.innerWidth/2, window.innerHeight/2);
+    }
+
+    // Helper to reuse the modal from Part 4
+    function triggerWinnerPopup(title, msg) {
+        const modal = document.getElementById('game-modal');
+        document.getElementById('win-title').innerText = title;
+        document.getElementById('win-msg').innerText = msg;
+        modal.classList.add('active');
+    }
+</script>
+<style>
+    /* ==========================================================================
+       18. WISH JAR SYSTEM (SECTION 12)
+       ========================================================================== */
+    .wish-jar-section {
+        padding: 100px 20px;
+        background: radial-gradient(circle at center, rgba(201, 214, 255, 0.05), transparent);
+    }
+
+    .jar-wrapper {
+        position: relative;
+        width: 220px;
+        height: 300px;
+        margin: 0 auto;
+        cursor: pointer;
+        perspective: 1000px;
+    }
+
+    .jar-glass {
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        border-radius: 40% 40% 15% 15%;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 0 30px rgba(201, 214, 255, 0.2), inset 0 0 20px rgba(255, 255, 255, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .jar-wrapper:hover .jar-glass {
+        transform: scale(1.05) rotate(2deg);
+    }
+
+    .jar-lid {
+        position: absolute;
+        top: -5px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 110px;
+        height: 25px;
+        background: #333;
+        border-radius: 8px;
+        z-index: 10;
+    }
+
+    .wish-particle {
+        position: absolute;
+        width: 8px;
+        height: 8px;
+        background: var(--romantic-pink);
+        border-radius: 50%;
+        filter: blur(2px);
+        animation: floatWish 4s infinite ease-in-out;
+    }
+
+    @keyframes floatWish {
+        0%, 100% { transform: translate(0, 0); opacity: 0.3; }
+        50% { transform: translate(var(--x), var(--y)); opacity: 1; }
+    }
+
+    .jar-output-text {
+        margin-top: 40px;
+        font-family: var(--font-love);
+        font-size: 2.2rem;
+        color: var(--moon-glow);
+        text-shadow: 0 0 10px var(--romantic-pink);
+        min-height: 50px;
+        text-align: center;
+    }
+
+    /* ==========================================================================
+       19. IF MOON HOLIDAY (STAR SKY - SECTION 13)
+       ========================================================================== */
+    .star-sky-section {
+        padding: 100px 20px;
+        text-align: center;
+    }
+
+    #star-canvas-area {
+        width: 100%;
+        max-width: 1000px;
+        height: 550px;
+        background: #000;
+        margin: 40px auto;
+        border-radius: 30px;
+        position: relative;
+        cursor: crosshair;
+        overflow: hidden;
+        border: 2px solid var(--glass-border);
+        box-shadow: inset 0 0 100px rgba(28, 31, 74, 1);
+    }
+
+    .named-star {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        background: white;
+        border-radius: 50%;
+        box-shadow: 0 0 10px white, 0 0 20px var(--moon-glow);
+        animation: starBlink 1.5s infinite alternate;
+    }
+
+    .named-star-label {
+        position: absolute;
+        font-size: 0.7rem;
+        color: var(--moon-glow);
+        white-space: nowrap;
+        pointer-events: none;
+        margin-top: 8px;
+        font-family: var(--font-body);
+        opacity: 0.8;
+    }
+
+    @keyframes starBlink {
+        from { transform: scale(0.8); opacity: 0.5; }
+        to { transform: scale(1.2); opacity: 1; }
+    }
+
+    /* ==========================================================================
+       20. LOVE METER FINALE (SECTION 14)
+       ========================================================================== */
+    .love-meter-section {
+        padding: 120px 20px;
+        text-align: center;
+    }
+
+    .meter-container {
+        width: 100%;
+        max-width: 500px;
+        height: 40px;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        border-radius: 20px;
+        margin: 40px auto;
+        position: relative;
+        overflow: hidden;
+    }
+
+    #love-fill {
+        width: 0%;
+        height: 100%;
+        background: linear-gradient(90deg, var(--romantic-pink), #ff4d4d);
+        box-shadow: 0 0 20px var(--romantic-pink);
+        transition: width 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .heart-btn-large {
+        width: 100px;
+        height: 100px;
+        background: var(--romantic-pink);
+        border-radius: 50%;
+        border: none;
+        font-size: 3rem;
+        color: white;
+        cursor: pointer;
+        box-shadow: 0 0 30px var(--romantic-pink);
+        transition: transform 0.2s;
+        animation: pulseHeart 2s infinite;
+    }
+
+    @keyframes pulseHeart {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+    }
+</style>
+
+<section id="wish-jar" class="wish-jar-section">
+    <h2 class="section-title">The Jar of endless wishes</h2>
+    <div class="jar-wrapper" onclick="drawWish()">
+        <div class="jar-lid"></div>
+        <div class="jar-glass" id="jar-particles">
+            </div>
+    </div>
+    <div class="jar-output-text" id="jar-msg">Click the jar to see my wishes...</div>
+</section>
+
+<section id="star-sky" class="star-sky-section">
+    <h2 class="section-title">if moon holiday tesukuntey..?</h2>
+    <p style="opacity: 0.8;">Show your power to dark sky turn into beautiful stars sky</p>
+    
+    <div id="star-canvas-area" onclick="handleStarPlacement(event)">
+        </div>
+</section>
+
+<section id="love-meter" class="love-meter-section">
+    <h2 class="section-title">Complete 100% Love for Me</h2>
+    <button class="heart-btn-large" onclick="handleLoveFill()">❤️</button>
+    
+    <div class="meter-container">
+        <div id="love-fill"></div>
+    </div>
+    
+    <h3 id="meter-percent" style="font-family: var(--font-heading);">0% Filled</h3>
+</section>
+
+<script>
+    /* --- WISH JAR ENGINE --- */
+    const jarMsgs = [
+        "You have unlimited wishes",
+        "I will try my best",
+        "Always waiting for you",
+        "I love you",
+        "Miss youhh"
+    ];
+
+    function initJar() {
+        const jar = document.getElementById('jar-particles');
+        for(let i=0; i<15; i++) {
+            const p = document.createElement('div');
+            p.className = 'wish-particle';
+            p.style.left = Math.random() * 100 + '%';
+            p.style.top = Math.random() * 100 + '%';
+            p.style.setProperty('--x', (Math.random() * 100 - 50) + 'px');
+            p.style.setProperty('--y', (Math.random() * 100 - 50) + 'px');
+            p.style.animationDelay = (Math.random() * 2) + 's';
+            jar.appendChild(p);
+        }
+    }
+    initJar();
+
+    function drawWish() {
+        const out = document.getElementById('jar-msg');
+        launchCrackers(window.innerWidth/2, window.innerHeight/2);
+        
+        // Shuffle logic
+        const randomMsg = jarMsgs[Math.floor(Math.random() * jarMsgs.length)];
+        out.style.opacity = 0;
+        setTimeout(() => {
+            out.innerText = randomMsg;
+            out.style.opacity = 1;
+        }, 200);
+    }
+
+    /* --- STAR SKY LOGIC --- */
+    function handleStarPlacement(e) {
+        const sky = document.getElementById('star-canvas-area');
+        const rect = sky.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        // Create Star
+        const star = document.createElement('div');
+        star.className = 'named-star';
+        star.style.left = x + 'px';
+        star.style.top = y + 'px';
+        
+        // Create Label
+        const label = document.createElement('div');
+        label.className = 'named-star-label';
+        label.style.left = (x + 5) + 'px';
+        label.style.top = (y + 5) + 'px';
+        label.innerText = 'star Vijju';
+
+        sky.appendChild(star);
+        sky.appendChild(label);
+
+        // Visual Feedback
+        triggerCrackers(e.clientX, e.clientY);
+    }
+
+    /* --- LOVE METER FINALE LOGIC --- */
+    let loveProgress = 0;
+    function handleLoveFill() {
+        if(loveProgress >= 100) return;
+        
+        loveProgress += 10;
+        document.getElementById('love-fill').style.width = loveProgress + '%';
+        document.getElementById('meter-percent').innerText = loveProgress + '% Filled';
+        
+        triggerCrackers(window.innerWidth/2, window.innerHeight/2);
+
+        if(loveProgress >= 100) {
+            setTimeout(() => {
+                // Grand Finale Popup
+                showModal(
+                    "happy birthday Vijju...", 
+                    "welcome to 16th world 🌍 😁✨ enjoy this day my pichhi one 🎀"
+                );
+                
+                // Continuous crackers for 3 seconds
+                let finale = setInterval(() => {
+                    launchCrackers(Math.random() * window.innerWidth, Math.random() * window.innerHeight);
+                }, 200);
+                setTimeout(() => clearInterval(finale), 3000);
+            }, 600);
+        }
+    }
+</script>
+<style>
+    /* ==========================================================================
+       21. CINEMATIC END CREDITS (SECTION 20)
+       ========================================================================== */
+    .end-credits-section {
+        height: 150vh; /* Long scroll for movie feel */
+        background: linear-gradient(to bottom, var(--bg-deep), #000);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 100vh; /* Starts below the fold */
+        position: relative;
+    }
+
+    .credits-scroll-box {
+        text-align: center;
+        width: 100%;
+        max-width: 800px;
+    }
+
+    .credit-group {
+        margin-bottom: 60px;
+        opacity: 0;
+        transform: translateY(50px);
+        transition: all 1s ease;
+    }
+
+    .credit-group.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .credit-label {
+        font-family: var(--font-body);
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        color: var(--romantic-pink);
+        margin-bottom: 10px;
+        display: block;
+    }
+
+    .credit-name {
+        font-family: var(--font-heading);
+        font-size: 2.5rem;
+        color: var(--pearl-white);
+        display: block;
+    }
+
+    .final-heart-logo {
+        font-size: 4rem;
+        margin-top: 100px;
+        filter: drop-shadow(0 0 20px var(--romantic-pink));
+        animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.15); }
+    }
+
+    /* ==========================================================================
+       22. AUDIO CONTROLLER UI
+       ========================================================================== */
+    #audio-ui {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 10000;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        background: var(--glass-bg);
+        backdrop-filter: blur(10px);
+        padding: 10px 20px;
+        border-radius: 30px;
+        border: 1px solid var(--glass-border);
+    }
+
+    .music-waves {
+        display: flex;
+        align-items: flex-end;
+        gap: 3px;
+        height: 20px;
+    }
+
+    .wave-bar {
+        width: 3px;
+        background: var(--romantic-pink);
+        animation: waveAnim 1s infinite ease-in-out;
+    }
+
+    @keyframes waveAnim {
+        0%, 100% { height: 5px; }
+        50% { height: 20px; }
+    }
+
+    /* ==========================================================================
+       23. GLOBAL PERFORMANCE BUG FIXES
+       ========================================================================== */
+    .is-scrolling * {
+        pointer-events: none; /* Disables hover heavy effects while scrolling for 60fps */
+    }
+</style>
+
+<section id="credits" class="end-credits-section">
+    <div class="credits-scroll-box">
+        <div class="credit-group">
+            <span class="credit-label">Leading Lady</span>
+            <span class="credit-name">Vijju</span>
+        </div>
+
+        <div class="credit-group">
+            <span class="credit-label">Created With Love By</span>
+            <span class="credit-name">Titan</span>
+        </div>
+
+        <div class="credit-group">
+            <span class="credit-label">Theme Song</span>
+            <span class="credit-name">Under The Same Moon</span>
+        </div>
+
+        <div class="credit-group">
+            <span class="credit-label">Location</span>
+            <span class="credit-name">Our 16th World 🌍</span>
+        </div>
+
+        <div class="credit-group" style="margin-top: 150px;">
+            <span class="credit-name" style="font-size: 3.5rem; color: var(--romantic-pink);">I Love You Vijju ❤️</span>
+            <p style="font-family: var(--font-love); font-size: 1.8rem; margin-top: 10px;">Forever & Always</p>
+        </div>
+
+        <div class="final-heart-logo">🌙❤️</div>
+    </div>
+</section>
+
+<div id="audio-ui" onclick="toggleGlobalMusic()">
+    <div class="music-waves" id="waves">
+        <div class="wave-bar" style="animation-delay: 0.1s"></div>
+        <div class="wave-bar" style="animation-delay: 0.3s"></div>
+        <div class="wave-bar" style="animation-delay: 0.2s"></div>
+        <div class="wave-bar" style="animation-delay: 0.4s"></div>
+    </div>
+    <span style="font-size: 0.8rem; letter-spacing: 1px;">MUSIC</span>
+    <audio id="bg-audio" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<script>
+    /* --- CREDIT SCROLL OBSERVER --- */
+    const creditObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.credit-group').forEach(group => {
+        creditObserver.observe(group);
+    });
+
+    /* --- AUDIO ENGINE --- */
+    let isPlaying = false;
+    const audio = document.getElementById('bg-audio');
+    const waves = document.getElementById('waves');
+
+    function toggleGlobalMusic() {
+        if (!isPlaying) {
+            audio.play().catch(e => console.log("User interaction needed for audio"));
+            waves.style.display = 'flex';
+            isPlaying = true;
+        } else {
+            audio.pause();
+            waves.style.display = 'none';
+            isPlaying = false;
+        }
+    }
+
+    /* --- GLOBAL SCROLL OPTIMIZATION --- */
+    let scrollTimer;
+    window.addEventListener('scroll', () => {
+        document.body.classList.add('is-scrolling');
+        clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(() => {
+            document.body.classList.remove('is-scrolling');
+        }, 150);
+    });
+
+    /* --- FINAL BOOTSTRAP --- */
+    console.log("%c [SYSTEM]: VIJJU BIRTHDAY UNIVERSE LOADED SUCCESSFULLY. ", "background: #FF8FB1; color: #000; font-weight: bold;");
+    console.log("%c [STATUS]: 2000+ Lines of Love Optimized. ", "color: #C9D6FF;");
+</script>
+<style>
+    /* ==========================================================================
+       24. MOBILE RESPONSIVE ENGINE (ULTRA-PROFESSIONAL)
+       ========================================================================== */
+    @media (max-width: 768px) {
+        .hero-h1 { font-size: 2.8rem; letter-spacing: -1px; }
+        .hero-p { font-size: 1.4rem; padding: 0 10px; }
+        
+        .nav-container { 
+            width: 95%; 
+            padding: 0 15px; 
+            height: 55px; 
+            bottom: 20px; /* Moves nav to bottom on mobile for better thumb reach */
+            top: auto;
+        }
+        
+        .nav-links { gap: 15px; }
+        .nav-links a { font-size: 0.65rem; }
+
+        .journey-grid { grid-template-columns: 1fr; }
+        .journey-card-wrapper { height: 400px; }
+        
+        .game-grid { 
+            grid-template-columns: repeat(3, 85px); 
+            grid-template-rows: repeat(3, 85px); 
+        }
+        
+        .letter-paper { padding: 30px; }
+        .letter-text { font-size: 1.2rem; line-height: 28px; }
+
+        .cake-scene { transform: scale(0.8); }
+        
+        .section-title { font-size: 2.2rem; }
+    }
+
+    /* ==========================================================================
+       25. HIGH-END UI POLISH (SHIMMER & GLOW)
+       ========================================================================== */
+    .shimmer {
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+        background-size: 200% 100%;
+        animation: shimmerEffect 3s infinite;
+    }
+
+    @keyframes shimmerEffect {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+    }
+
+    /* Professional "16th World" Pulse */
+    .world-16-pulse {
+        animation: worldGlow 2s infinite alternate;
+    }
+
+    @keyframes worldGlow {
+        from { text-shadow: 0 0 10px var(--romantic-pink); }
+        to { text-shadow: 0 0 30px var(--romantic-pink), 0 0 50px #fff; }
+    }
+
+    /* ==========================================================================
+       26. CRACKER BUG FIXES (PERSISTENCE LIMIT)
+       ========================================================================== */
+    #crackers-hint {
+        position: fixed;
+        bottom: 100px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        opacity: 0.4;
+        pointer-events: none;
+    }
+</style>
+
+<div id="crackers-hint">Touch anywhere for magic ✨</div>
+
+<script>
+    /* ==========================================================================
+       27. ADVANCED PHYSICS-BASED STAR PARALLAX
+       ========================================================================== */
+    document.addEventListener('mousemove', (e) => {
+        const moveX = (e.clientX - window.innerWidth / 2) * 0.01;
+        const moveY = (e.clientY - window.innerHeight / 2) * 0.01;
+        
+        // Move the universe slightly against the mouse for 3D depth
+        document.getElementById('universe-layer').style.transform = 
+            `translate(${moveX}px, ${moveY}px) scale(1.1)`;
+    });
+
+    /* ==========================================================================
+       28. PROFESSIONAL ERROR HANDLING & BUGS FIXES
+       ========================================================================== */
+    
+    // Fix: Prevent Cracker Overload on Mobile
+    let lastCrackerTime = 0;
+    const CRACKER_THROTTLE = 100; // ms
+
+    const originalLaunchCrackers = launchCrackers;
+    launchCrackers = function(x, y) {
+        const now = Date.now();
+        if (now - lastCrackerTime > CRACKER_THROTTLE) {
+            originalLaunchCrackers(x, y);
+            lastCrackerTime = now;
+        }
+    };
+
+    // Fix: Cracker Auto-Stop Logic (Ensures particles don't eat RAM)
+    function cleanupParticles() {
+        if (particles.length > 500) {
+            particles = particles.slice(-200); // Keep only newest 200
+        }
+    }
+    setInterval(cleanupParticles, 5000);
+
+    /* ==========================================================================
+       29. EASTER EGG: "VIJJU" KONAMI CODE
+       ========================================================================== */
+    let keys = "";
+    document.addEventListener('keydown', (e) => {
+        keys += e.key.toLowerCase();
+        if (keys.includes("vijju")) {
+            triggerCrackers(window.innerWidth / 2, window.innerHeight / 2);
+            alert("I Love You My Lady Tiger! ❤️");
+            keys = "";
+        }
+        if (keys.length > 10) keys = "";
+    });
+
+    /* ==========================================================================
+       30. FINAL TOUCH: AUTOMATIC SCROLL SNAP
+       ========================================================================== */
+    // This makes the cinematic experience feel like a professional app
+    let options = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.7
+    };
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                // Update Nav Active State if needed
+                console.log("Entering: " + entry.target.id);
+            }
+        });
+    }, options);
+
+    document.querySelectorAll('section').forEach(section => {
+        sectionObserver.observe(section);
+    });
+
+    /* ==========================================================================
+       31. FINAL ASSEMBLY COMPLETE
+       ========================================================================== */
+    // All 20 sections, games, cake, and logic are now integrated.
+    // To use: Save all 10 parts into one HTML file.
+</script>
+
